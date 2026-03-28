@@ -1,0 +1,43 @@
+# ============================================================
+#  BiblioNational Djibouti — .gitignore
+# ============================================================
+
+# ─── Fichiers de configuration sensibles ───────────────────
+config.php            # Contient les credentials DB → NE PAS PUBLIER
+.env
+*.env
+
+# ─── Uploads utilisateurs ──────────────────────────────────
+assets/uploads/
+!assets/uploads/.gitkeep
+!assets/uploads/profiles/.gitkeep
+
+# ─── Fichiers de test (supprimer en production) ────────────
+test_deploy.php
+test_features.php
+checklist.php
+debug_auth.php
+replace_name.php
+update_books_pdo.php
+update_emprunt_pdo.php
+update_index_design.php
+
+# ─── Sauvegardes et exports locaux ─────────────────────────
+export_bibliodj_final.sql
+migration_paiement_ligne.sql
+update_emprunt.sql
+
+# ─── Système ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.bak
+*.tmp
+*.log
+/error_log
+
+# ─── Divers ─────────────────────────────────────────────────
+node_modules/
+vendor/
+.vscode/settings.json
